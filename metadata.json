@@ -1,0 +1,6 @@
+{
+  "name": "Wavy Barber Shop",
+  "description": "Precision grooming, modern haircuts, haircare, kids' cuts, and at-home barbering by Wavy Barber Shop (@wavy_barber_shop).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
